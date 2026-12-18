@@ -7042,6 +7042,7 @@ sort: by_weight
 变短	bian duan	1278
 编队	bian dui	835
 便对	bian dui	653
+变对	bian dui	289
 变钝	bian dun	490
 变多	bian duo	2867
 匾额	bian e	242
@@ -12927,6 +12928,7 @@ sort: by_weight
 插下	cha xia	814
 插线	cha xian	204
 查线	cha xian	53
+茶筅	cha xian	6
 茶香	cha xiang	1206
 茶乡	cha xiang	702
 插香	cha xiang	39
@@ -17243,6 +17245,7 @@ sort: by_weight
 丑得	chou de	182
 稠的	chou de	116
 愁得	chou de	92
+瞅的	chou de	82
 抽得	chou de	73
 臭得	chou de	58
 仇敌	chou di	951
@@ -21199,6 +21202,7 @@ sort: by_weight
 错判	cuo pan	383
 错配	cuo pei	923
 错票	cuo piao	53
+错拼	cuo pin	45
 搓破	cuo po	55
 错切	cuo qie	73
 措勤	cuo qin	418
@@ -22198,8 +22202,8 @@ sort: by_weight
 打去	da qu	295
 大去	da qu	236
 大驱	da qu	188
-打拳	da quan	3005
-大全	da quan	1623
+大全	da quan	3005
+打拳	da quan	1623
 大圈	da quan	1444
 大权	da quan	530
 打全	da quan	320
@@ -24613,11 +24617,11 @@ sort: by_weight
 刀匠	dao jiang	148
 倒酱	dao jiang	58
 道教	dao jiao	1900
-岛礁	dao jiao	439
-倒角	dao jiao	376
+倒角	dao jiao	439
+岛礁	dao jiao	376
+到脚	dao jiao	355
 道滘	dao jiao	232
-到脚	dao jiao	185
-倒嚼	dao jiao	62
+倒嚼	dao jiao	68
 倒脚	dao jiao	62
 倒胶	dao jiao	36
 倒睫	dao jie	100
@@ -25633,6 +25637,7 @@ sort: by_weight
 灯影	deng ying	154
 登瀛	deng ying	139
 登用	deng yong	590
+等有	deng you	312
 灯油	deng you	132
 灯诱	deng you	62
 等于	deng yu	35818
@@ -26196,6 +26201,7 @@ sort: by_weight
 低能	di neng	1473
 迪尼	di ni	364
 底泥	di ni	346
+帝辇	di nian	120
 涤捻	di nian	90
 低扭	di niu	443
 地牛	di niu	84
@@ -31027,6 +31033,7 @@ sort: by_weight
 蹲了	dun le	533
 钝了	dun le	147
 炖梨	dun li	544
+炖料	dun liao	76
 敦伦	dun lun	608
 墩帽	dun mao	117
 蹲苗	dun miao	129
@@ -35187,8 +35194,8 @@ sort: by_weight
 费老	fei lao	94
 废了	fei le	6355
 费了	fei le	3639
-飞乐	fei le	2191
-飞了	fei le	496
+飞了	fei le	2191
+飞乐	fei le	496
 斐乐	fei le	396
 肥了	fei le	316
 飞雷	fei lei	662
@@ -36547,6 +36554,7 @@ sort: by_weight
 风能	feng neng	816
 封泥	feng ni	113
 丰年	feng nian	267
+凤辇	feng nian	110
 蜂鸟	feng niao	738
 凤鸟	feng niao	648
 风鸟	feng niao	504
@@ -37117,6 +37125,7 @@ sort: by_weight
 副操	fu cao	57
 复测	fu ce	207
 腹侧	fu ce	169
+浮层	fu ceng	94
 复层	fu ceng	28
 覆层	fu ceng	27
 负层	fu ceng	22
@@ -38395,8 +38404,9 @@ sort: by_weight
 付诸	fu zhu	763
 扶住	fu zhu	737
 扶助	fu zhu	370
-缚住	fu zhu	200
-伏诛	fu zhu	167
+伏诛	fu zhu	200
+缚住	fu zhu	167
+服主	fu zhu	160
 腹蛛	fu zhu	150
 浮竹	fu zhu	118
 复转	fu zhuan	3
@@ -41274,7 +41284,7 @@ sort: by_weight
 各选	ge xuan	878
 鸽血	ge xue	62
 个呀	ge ya	909
-咯牙	ge ya	294
+硌牙	ge ya	294
 格雅	ge ya	48
 格言	ge yan	842
 铬盐	ge yan	482
@@ -42713,6 +42723,7 @@ sort: by_weight
 公庄	gong zhuang	796
 公装	gong zhuang	647
 弓状	gong zhuang	460
+宫装	gong zhuang	123
 公锥	gong zhui	76
 供桌	gong zhuo	126
 工拙	gong zhuo	113
@@ -47455,8 +47466,8 @@ sort: by_weight
 还小	hai xiao	1742
 还笑	hai xiao	210
 海校	hai xiao	168
-海蟹	hai xie	424
-还写	hai xie	382
+还写	hai xie	424
+海蟹	hai xie	382
 海协	hai xie	344
 还鞋	hai xie	25
 海信	hai xin	2076
@@ -47787,7 +47798,7 @@ sort: by_weight
 韩剧	han ju	4010
 汉剧	han ju	702
 焊炬	han ju	43
-韩军	han jun	3580
+韩军	han jun	580
 汉军	han jun	455
 含菌	han jun	62
 焊开	han kai	43
@@ -48588,7 +48599,7 @@ sort: by_weight
 豪快	hao kuai	519
 好宽	hao kuan	270
 好亏	hao kui	702
-好困	hao kun	317
+好困	hao kun	617
 好啦	hao la	7571
 好辣	hao la	219
 好来	hao lai	562
@@ -49575,6 +49586,7 @@ sort: by_weight
 喝完	he wan	4456
 河湾	he wan	197
 喝碗	he wan	157
+合完	he wan	129
 和婉	he wan	125
 河网	he wang	104
 核网	he wang	94
@@ -63709,11 +63721,12 @@ sort: by_weight
 借物	jie wu	196
 解悟	jie wu	156
 解析	jie xi	28634
-杰西	jie xi	1959
-洁西	jie xi	310
+结息	jie xi	1959
+杰西	jie xi	310
 接戏	jie xi	248
 街西	jie xi	198
-结息	jie xi	158
+解系	jie xi	182
+洁西	jie xi	158
 解吸	jie xi	126
 揭西	jie xi	100
 姐系	jie xi	80
@@ -73684,6 +73697,7 @@ sort: by_weight
 来料	lai liao	94
 来临	lai lin	5699
 来领	lai ling	261
+来流	lai liu	39
 来咯	lai lo	562
 来龙	lai long	28
 来喽	lai lou	214
@@ -76774,7 +76788,6 @@ sort: by_weight
 立钻	li zuan	40
 力作	li zuo	650
 离座	li zuo	144
-俩口	lia kou	842
 俩俩	lia lia	60
 俩钱	lia qian	62
 俩人	lia ren	11191
@@ -77273,7 +77286,8 @@ sort: by_weight
 莲台	lian tai	131
 联泰	lian tai	124
 练摊	lian tan	85
-莲塘	lian tang	38
+莲塘	lian tang	52
+连堂	lian tang	38
 脸膛	lian tang	36
 练塘	lian tang	31
 脸疼	lian teng	738
@@ -80635,6 +80649,7 @@ sort: by_weight
 龙脑	long nao	69
 笼内	long nei	44
 龙年	long nian	110
+龙辇	long nian	62
 龙娘	long niang	459
 龙鸟	long niao	608
 龙女	long nv	1346
@@ -80847,7 +80862,6 @@ sort: by_weight
 漏测	lou ce	39
 楼层	lou ceng	4195
 漏铲	lou chan	69
-楼长	lou chang	819
 漏场	lou chang	53
 耧车	lou che	42
 漏乘	lou cheng	83
@@ -81085,6 +81099,7 @@ sort: by_weight
 搂在	lou zai	176
 露在	lou zai	103
 漏站	lou zhan	83
+楼长	lou zhang	819
 搂着	lou zhe	1583
 露着	lou zhe	474
 漏诊	lou zhen	430
@@ -89954,6 +89969,7 @@ sort: by_weight
 那哥	na ge	896
 那歌	na ge	539
 拿给	na gei	1661
+那给	na gei	304
 那根	na gen	2236
 哪根	na gen	292
 拿根	na gen	204
@@ -91274,6 +91290,7 @@ sort: by_weight
 挠过	nao guo	549
 脑海	nao hai	2609
 闹海	nao hai	702
+闹好	nao hao	61
 瑙河	nao he	1071
 恼恨	nao hen	57
 闹哄	nao hong	13
@@ -92772,6 +92789,7 @@ sort: by_weight
 撵我	nian wo	28
 廿五	nian wu	53
 年息	nian xi	345
+辇席	nian xi	29
 年下	nian xia	1737
 年限	nian xian	5401
 年线	nian xian	5131
@@ -99071,6 +99089,7 @@ sort: by_weight
 器件	qi jian	3240
 起见	qi jian	1312
 七件	qi jian	295
+弃件	qi jian	186
 齐肩	qi jian	172
 七剑	qi jian	137
 七间	qi jian	109
@@ -105618,6 +105637,7 @@ sort: by_weight
 却把	que ba	2490
 雀斑	que ban	631
 确保	que bao	35190
+缺包	que bao	303
 却被	que bei	14155
 却比	que bi	1278
 却变	que bian	72
@@ -110445,6 +110465,7 @@ sort: by_weight
 沙底	sha di	100
 砂底	sha di	54
 砂地	sha di	37
+沙嗲	sha dia	116
 傻点	sha dian	724
 沙甸	sha dian	688
 杀掉	sha diao	7966
@@ -110452,7 +110473,6 @@ sort: by_weight
 傻掉	sha diao	317
 傻屌	sha diao	253
 杀跌	sha die	776
-沙爹	sha die	116
 沙钉	sha ding	66
 纱锭	sha ding	9
 沙洞	sha dong	25
@@ -132761,6 +132781,7 @@ sort: by_weight
 脱泡	tuo pao	53
 脱盆	tuo pen	129
 脱皮	tuo pi	1199
+妥皮	tuo pi	165
 托劈	tuo pi	72
 脱贫	tuo pin	722
 拓扑	tuo pu	4946
@@ -132874,6 +132895,7 @@ sort: by_weight
 脱嗅	tuo xiu	180
 脱溴	tuo xiu	110
 脱序	tuo xu	19
+拖选	tuo xuan	323
 脱楦	tuo xuan	81
 脱靴	tuo xue	94
 托娅	tuo ya	621
@@ -135156,6 +135178,7 @@ sort: by_weight
 伪画	wei hua	62
 为怀	wei huai	47
 未还	wei huan	185
+微环	wei huan	180
 为患	wei huan	163
 为欢	wei huan	149
 未换	wei huan	134
@@ -135579,11 +135602,12 @@ sort: by_weight
 味千	wei qian	689
 未签	wei qian	587
 围墙	wei qiang	2386
-为抢	wei qiang	1066
-围抢	wei qiang	861
+危墙	wei qiang	1427
+围抢	wei qiang	661
 伟强	wei qiang	608
-危墙	wei qiang	427
+微腔	wei qiang	520
 胃腔	wei qiang	235
+为抢	wei qiang	201
 危桥	wei qiao	795
 微翘	wei qiao	608
 渭桥	wei qiao	252
@@ -136500,6 +136524,7 @@ sort: by_weight
 温良	wen liang	349
 温凉	wen liang	200
 文亮	wen liang	160
+辒辌	wen liang	17
 文林	wen lin	44
 文灵	wen ling	94
 闻令	wen ling	62
@@ -141180,6 +141205,7 @@ sort: by_weight
 下钻	xia zuan	245
 下嘴	xia zui	336
 下作	xia zuo	1024
+瞎做	xia zuo	310
 下左	xia zuo	103
 下座	xia zuo	82
 显矮	xian ai	512
@@ -141784,6 +141810,7 @@ sort: by_weight
 仙楼	xian lou	2
 线路	xian lu	15697
 显露	xian lu	2000
+现卤	xian lu	911
 贤路	xian lu	781
 险路	xian lu	668
 先露	xian lu	148
@@ -172894,8 +172921,8 @@ sort: by_weight
 种竹	zhong zhu	112
 中渚	zhong zhu	101
 重煮	zhong zhu	58
-中专	zhong zhuan	2239
-中转	zhong zhuan	1770
+中转	zhong zhuan	2239
+中专	zhong zhuan	1770
 中装	zhong zhuang	2324
 中庄	zhong zhuang	819
 钟状	zhong zhuang	521
@@ -204044,6 +204071,7 @@ sort: by_weight
 备用鞋	bei yong xie	103
 备用药	bei yong yao	66
 被用于	bei yong yu	2462
+备用轴	bei yong zhou	79
 备用桌	bei yong zhuo	103
 被用作	bei yong zuo	1030
 北邮吧	bei you ba	261
@@ -208507,6 +208535,7 @@ sort: by_weight
 变美女	bian mei nv	482
 便没有	bian mei you	669
 变没有	bian mei you	602
+便没再	bian mei zai	12
 变萌了	bian meng le	52
 便秘啊	bian mi a	346
 便秘吧	bian mi ba	225
@@ -215597,7 +215626,6 @@ sort: by_weight
 不得将	bu de jiang	1062
 不得劲	bu de jin	367
 不得进	bu de jin	85
-不得近	bu de jin	76
 不得开	bu de kai	878
 不得空	bu de kong	60
 不得哭	bu de ku	486
@@ -230367,6 +230395,9 @@ sort: by_weight
 差一口	cha yi kou	26
 差一块	cha yi kuai	508
 诧异了	cha yi le	770
+差一轮	cha yi lun	173
+差异论	cha yi lun	94
+查一轮	cha yi lun	90
 差异率	cha yi lv	423
 差一门	cha yi men	26
 差一秒	cha yi miao	441
@@ -235311,8 +235342,8 @@ sort: by_weight
 彻地钟	che di zhong	256
 扯电线	che dian xian	52
 撤掉吧	che diao ba	297
-扯掉了	che diao le	720
-撤掉了	che diao le	574
+撤掉了	che diao le	720
+扯掉了	che diao le	574
 车顶板	che ding ban	194
 车顶被	che ding bei	450
 车顶部	che ding bu	540
@@ -244836,6 +244867,7 @@ sort: by_weight
 踹开门	chuai kai men	508
 踹了踹	chuai le chuai	52
 搋了搋	chuai le chuai	52
+揣了只	chuai le zhi	73
 踹两脚	chuai liang jiao	22
 踹门了	chuai men le	315
 搋面粉	chuai mian fen	52
@@ -254044,6 +254076,7 @@ sort: by_weight
 村里头	cun li tou	500
 存量大	cun liang da	612
 存量房	cun liang fang	141
+存两份	cun liang fen	23
 村两委	cun liang wei	22
 存聊天	cun liao tian	68
 村领导	cun ling dao	16
@@ -258876,6 +258909,7 @@ sort: by_weight
 大巨头	da ju tou	331
 大局限	da ju xian	562
 大巨星	da ju xing	670
+大聚义	da ju yi	50
 大剧院	da ju yuan	703
 打句子	da ju zi	454
 大橘子	da ju zi	142
@@ -301189,7 +301223,8 @@ sort: by_weight
 恶毒地	e du de	80
 额度低	e du di	66
 额度高	e du gao	151
-恶毒了	e du le	639
+额度了	e du le	639
+恶毒了	e du le	206
 恶毒女	e du nv	729
 饿肚皮	e du pi	13
 阿堵物	e du wu	405
@@ -301908,6 +301943,7 @@ sort: by_weight
 二本率	er ben lv	374
 二本书	er ben shu	778
 二本线	er ben xian	878
+二本针	er ben zhen	36
 二泵房	er beng fang	76
 耳闭病	er bi bing	45
 尔必达	er bi da	508
@@ -331659,7 +331695,6 @@ sort: by_weight
 歌坛上	ge tan shang	25
 哥谭市	ge tan shi	2270
 歌坛中	ge tan zhong	378
-个堂区	ge tang qu	1040
 戈特尔	ge te er	230
 哥特风	ge te feng	688
 戈特曼	ge te man	310
@@ -331911,6 +331946,7 @@ sort: by_weight
 个学校	ge xue xiao	1647
 各学校	ge xue xiao	832
 各学院	ge xue yuan	783
+硌牙齿	ge ya chi	84
 葛鸦儿	ge ya er	4
 戈雅河	ge ya he	50
 戈雅奖	ge ya jiang	13
@@ -339032,7 +339068,6 @@ sort: by_weight
 古板的	gu ban de	301
 古板块	gu ban kuai	261
 古堡灰	gu bao hui	202
-股薄肌	gu bao ji	297
 雇保姆	gu bao mu	57
 古堡式	gu bao shi	410
 古贝春	gu bei chun	38
@@ -339057,6 +339092,7 @@ sort: by_weight
 谷丙凤	gu bing feng	130
 古兵器	gu bing qi	495
 菇柄头	gu bing tou	28
+股薄肌	gu bo ji	297
 钴玻璃	gu bo li	310
 古柏林	gu bo lin	6
 古波斯	gu bo si	192
@@ -341757,6 +341793,7 @@ sort: by_weight
 怪吓人	guai xia ren	720
 怪现象	guai xian xiang	273
 怪现状	guai xian zhuang	78
+怪像的	guai xiang de	36
 乖小孩	guai xiao hai	549
 怪小孩	guai xiao hai	353
 怪笑了	guai xiao le	324
@@ -342613,6 +342650,7 @@ sort: by_weight
 管理性	guan li xing	153
 管理学	guan li xue	5115
 管理严	guan li yan	986
+管理页	guan li ye	93
 管理业	guan li ye	22
 管理易	guan li yi	410
 管理用	guan li yong	882
@@ -348345,7 +348383,6 @@ sort: by_weight
 哈立德	ha li de	32
 哈里德	ha li de	29
 哈利迪	ha li di	185
-哈利法	ha li fa	408
 哈里发	ha li fa	367
 哈理工	ha li gong	486
 哈里哈	ha li ha	513
@@ -348479,7 +348516,6 @@ sort: by_weight
 哈市的	ha shi de	522
 哈什河	ha shi he	162
 哈士蟆	ha shi ma	9
-蛤士蟆	ha shi ma	8
 哈士奇	ha shi qi	882
 哈斯丁	ha si ding	338
 哈斯卡	ha si ka	94
@@ -355850,6 +355886,7 @@ sort: by_weight
 好中医	hao zhong yi	635
 好种植	hao zhong zhi	490
 好种子	hao zhong zi	22
+好周到	hao zhou dao	402
 好粥道	hao zhou dao	333
 好周末	hao zhou mo	814
 毫州市	hao zhou shi	3
@@ -361260,7 +361297,6 @@ sort: by_weight
 很好到	hen hao dao	729
 很好的	hen hao de	85188
 很好地	hen hao de	12126
-很好得	hen hao de	622
 很好滴	hen hao di	770
 很耗电	hen hao dian	814
 很好点	hen hao dian	680
@@ -380767,6 +380803,7 @@ sort: by_weight
 回了家	hui le jia	1394
 回了句	hui le ju	455
 会了吗	hui le ma	63
+回了吗	hui le ma	60
 会了没	hui le mei	540
 回了没	hui le mei	369
 惠勒年	hui le nian	230
@@ -418785,6 +418822,7 @@ sort: by_weight
 进士坊	jin shi fang	410
 金师傅	jin shi fu	734
 进士糕	jin shi gao	52
+仅适合	jin shi he	69
 进食后	jin shi hou	806
 近视后	jin shi hou	407
 金狮湖	jin shi hu	567
@@ -421885,6 +421923,7 @@ sort: by_weight
 敬事房	jing shi fang	79
 净石宫	jing shi gong	50
 警示函	jing shi han	706
+竟是和	jing shi he	179
 京使回	jing shi hui	45
 净时间	jing shi jian	405
 镜世界	jing shi jie	531
@@ -427828,6 +427867,7 @@ sort: by_weight
 居中国	ju zhong guo	787
 局中局	ju zhong ju	104
 剧中剧	ju zhong ju	94
+橘中秘	ju zhong mi	25
 局中人	ju zhong ren	427
 剧中人	ju zhong ren	232
 举重赛	ju zhong sai	0
@@ -450091,7 +450131,6 @@ sort: by_weight
 老李头	lao li tou	616
 酪梨油	lao li you	266
 劳力者	lao li zhe	52
-老俩口	lao lia kou	57
 老练的	lao lian de	792
 老脸了	lao lian le	356
 老脸皮	lao lian pi	356
@@ -455382,7 +455421,6 @@ sort: by_weight
 俩孩子	lia hai zi	502
 俩鸡蛋	lia ji dan	518
 俩姐妹	lia jie mei	508
-俩口子	lia kou zi	47
 俩老头	lia lao tou	446
 俩馒头	lia man tou	423
 俩美女	lia mei nv	432
@@ -456649,6 +456687,7 @@ sort: by_weight
 连滩组	lian tan zu	45
 莲塘坳	lian tang ao	180
 炼糖厂	lian tang chang	3
+连堂课	lian tang ke	73
 莲塘路	lian tang lu	220
 莲塘尾	lian tang wei	441
 连特河	lian te he	162
@@ -475887,6 +475926,7 @@ sort: by_weight
 没封号	mei feng hao	274
 没封好	mei feng hao	92
 美缝剂	mei feng ji	173
+美缝胶	mei feng jiao	52
 没风景	mei feng jing	814
 美风景	mei feng jing	315
 没封口	mei feng kou	454
@@ -502009,6 +502049,7 @@ sort: by_weight
 你改观	ni gai guan	274
 你改过	ni gai guo	454
 你改行	ni gai hang	374
+你改好	ni gai hao	410
 你盖好	ni gai hao	374
 你该和	ni gai he	333
 你该换	ni gai huan	432
@@ -505688,6 +505729,7 @@ sort: by_weight
 尼龙网	ni long wang	28
 尼龙线	ni long xian	138
 尼龙弦	ni long xian	124
+尼龙柱	ni long zhu	50
 你露出	ni lou chu	508
 你漏了	ni lou le	342
 你楼上	ni lou shang	468
@@ -508463,7 +508505,6 @@ sort: by_weight
 你身后	ni shen hou	878
 你身怀	ni shen huai	360
 你神魂	ni shen hun	446
-你沈家	ni shen jia	279
 你神经	ni shen jing	670
 你深刻	ni shen ke	608
 你神力	ni shen li	212
@@ -508584,7 +508625,6 @@ sort: by_weight
 你省着	ni sheng zhe	342
 你升职	ni sheng zhi	576
 你是啊	ni shi a	562
-你是阿	ni shi a	361
 你是爱	ni shi ai	850
 你示爱	ni shi ai	293
 你是按	ni shi an	495
@@ -535175,8 +535215,8 @@ sort: by_weight
 浅浅啊	qian qian a	279
 芊芊啊	qian qian a	220
 千千遍	qian qian bian	256
-欠钱的	qian qian de	1206
-浅浅的	qian qian de	528
+浅浅的	qian qian de	1206
+欠钱的	qian qian de	528
 欠欠的	qian qian de	299
 钱钱饭	qian qian fan	171
 签签会	qian qian hui	261
@@ -536026,6 +536066,7 @@ sort: by_weight
 前一天	qian yi tian	9838
 前一条	qian yi tiao	154
 前一晚	qian yi wan	1382
+迁移完	qian yi wan	616
 前一万	qian yi wan	558
 前一位	qian yi wei	945
 前异物	qian yi wu	100
@@ -549103,6 +549144,7 @@ sort: by_weight
 确认样	que ren yang	315
 确认者	que ren zhe	418
 确认中	que ren zhong	742
+缺啥不	que sha bu	138
 确善能	que shan neng	284
 却上了	que shang le	540
 却伤了	que shang le	372
@@ -552419,6 +552461,7 @@ sort: by_weight
 人事费	ren shi fei	428
 任师傅	ren shi fu	432
 认识高	ren shi gao	648
+认识个	ren shi ge	84
 人事股	ren shi gu	500
 任时光	ren shi guang	598
 认识过	ren shi guo	819
@@ -552749,7 +552792,8 @@ sort: by_weight
 任务五	ren wu wu	428
 任务线	ren wu xian	652
 人物线	ren wu xian	448
-人物像	ren wu xiang	576
+任务项	ren wu xiang	576
+人物像	ren wu xiang	311
 任务型	ren wu xing	1112
 任务一	ren wu yi	1022
 人物一	ren wu yi	859
@@ -556876,8 +556920,8 @@ sort: by_weight
 软肋了	ruan lei le	436
 朊粒病	ruan li bing	52
 软沥青	ruan li qing	117
-软连接	ruan lian jie	72
-软链接	ruan lian jie	65
+软链接	ruan lian jie	72
+软连接	ruan lian jie	65
 软联通	ruan lian tong	4
 软磷脂	ruan lin zhi	279
 软流层	ruan liu ceng	31
@@ -562502,6 +562546,7 @@ sort: by_weight
 沙地靴	sha di xue	52
 沙蒂永	sha di yong	693
 沙嗲酱	sha dia jiang	450
+沙嗲面	sha dia mian	10
 沙嗲王	sha dia wang	346
 砂垫层	sha dian ceng	270
 沙甸河	sha dian he	238
@@ -562516,7 +562561,6 @@ sort: by_weight
 沙雕图	sha diao tu	310
 沙雕文	sha diao wen	68
 杀掉我	sha diao wo	544
-沙爹酱	sha die jiang	38
 沙丁鱼	sha ding yu	465
 啥东东	sha dong dong	612
 沙东街	sha dong jie	274
@@ -573339,6 +573383,7 @@ sort: by_weight
 圣姑庙	sheng gu miao	200
 生骨肉	sheng gu rou	118
 生谷芽	sheng gu ya	162
+生瓜蛋	sheng gua dan	61
 生瓜子	sheng gua zi	702
 绳罐道	sheng guan dao	45
 升官渡	sheng guan du	252
@@ -582183,6 +582228,7 @@ sort: by_weight
 石小满	shi xiao man	238
 是小猫	shi xiao mao	706
 石小猛	shi xiao meng	22
+时效内	shi xiao nei	51
 时小念	shi xiao nian	518
 是小女	shi xiao nv	958
 试销品	shi xiao pin	50
@@ -597126,6 +597172,8 @@ sort: by_weight
 死不得	si bu de	16
 死不掉	si bu diao	526
 撕不掉	si bu diao	380
+死补丁	si bu ding	65
+四不定	si bu ding	19
 撕不动	si bu dong	103
 四步法	si bu fa	432
 死不放	si bu fang	590
@@ -597315,6 +597363,7 @@ sort: by_weight
 丝带结	si dai jie	41
 丝带姐	si dai jie	4
 四带俩	si dai lia	26
+死代码	si dai ma	83
 四代目	si dai mu	666
 四代人	si dai ren	576
 斯黛西	si dai xi	306
@@ -619295,6 +619344,7 @@ sort: by_weight
 他用刀	ta yong dao	482
 他用到	ta yong dao	357
 他用得	ta yong de	405
+他用的	ta yong de	201
 他用饭	ta yong fan	202
 他勇敢	ta yong gan	670
 他用功	ta yong gong	328
@@ -634372,6 +634422,7 @@ sort: by_weight
 听耳机	ting er ji	724
 听儿童	ting er tong	392
 听发财	ting fa cai	26
+挺发愁	ting fa chou	240
 停发了	ting fa le	414
 挺烦的	ting fan de	305
 听烦了	ting fan le	626
@@ -665580,9 +665631,9 @@ sort: by_weight
 我是仙	wo shi xian	102
 我是想	wo shi xiang	1090
 我是向	wo shi xiang	536
-我是小	wo shi xiao	1156
-我是笑	wo shi xiao	456
-卧室小	wo shi xiao	283
+我是笑	wo shi xiao	1156
+卧室小	wo shi xiao	456
+我是小	wo shi xiao	283
 我是写	wo shi xie	630
 我是新	wo shi xin	1152
 我是信	wo shi xin	650
@@ -690698,6 +690749,7 @@ sort: by_weight
 相通吧	xiang tong ba	236
 相同步	xiang tong bu	464
 相同的	xiang tong de	1944
+相通的	xiang tong de	436
 相同点	xiang tong dian	1470
 想通过	xiang tong guo	7225
 想通后	xiang tong hou	436
@@ -695263,7 +695315,6 @@ sort: by_weight
 小栗子	xiao li zi	357
 小粒子	xiao li zi	285
 小梨子	xiao li zi	280
-小俩口	xiao lia kou	41
 小恋爱	xiao lian ai	459
 笑脸吧	xiao lian ba	297
 笑脸包	xiao lian bao	436
@@ -702621,7 +702672,8 @@ sort: by_weight
 新获得	xin huo de	91
 新活动	xin huo dong	1130
 新火花	xin huo hua	464
-新火箭	xin huo jian	410
+新货件	xin huo jian	410
+新火箭	xin huo jian	203
 新活力	xin huo li	28
 心火牧	xin huo mu	266
 新火山	xin huo shan	315
@@ -724444,6 +724496,7 @@ sort: by_weight
 一本线	yi ben xian	1174
 依本韵	yi ben yun	45
 一本账	yi ben zhang	540
+一本针	yi ben zhen	36
 已崩溃	yi beng kui	500
 一比啊	yi bi a	441
 一笔吧	yi bi ba	418
@@ -742867,12 +742920,11 @@ sort: by_weight
 邮寄到	you ji dao	996
 有几道	you ji dao	778
 有机稻	you ji dao	361
+有机地	you ji de	842
 犹记得	you ji de	791
-又记得	you ji de	712
-有机的	you ji de	641
-有记得	you ji de	456
+有机的	you ji de	712
+有记得	you ji de	641
 幽寂的	you ji de	256
-有机地	you ji di	842
 有几点	you ji dian	2804
 又激动	you ji dong	783
 又嫉妒	you ji du	616
@@ -748937,6 +748989,7 @@ sort: by_weight
 预留量	yu liu liang	225
 预留票	yu liu piao	53
 预留区	yu liu qu	360
+预留位	yu liu wei	90
 玉六线	yu liu xian	220
 预留桌	yu liu zhuo	92
 鱼龙惨	yu long can	50
@@ -774493,7 +774546,8 @@ sort: by_weight
 直边波	zhi bian bo	45
 纸变脆	zhi bian cui	32
 纸编垫	zhi bian dian	32
-质变化	zhi bian hua	832
+只变化	zhi bian hua	332
+值变化	zhi bian hua	102
 知边界	zhi bian jie	459
 纸编筐	zhi bian kuang	32
 质变了	zhi bian le	536
@@ -783436,6 +783490,7 @@ sort: by_weight
 帚石南	zhou shi nan	342
 帚石楠	zhou shi nan	110
 轴视图	zhou shi tu	238
+周视图	zhou shi tu	185
 周师兄	zhou shi xiong	6
 咒世主	zhou shi zhu	220
 州首府	zhou shou fu	968
@@ -785053,7 +785108,7 @@ sort: by_weight
 主流程	zhu liu cheng	223
 猪柳蛋	zhu liu dan	6
 主流道	zhu liu dao	418
-驻留的	zhu liu de	531
+主流的	zhu liu de	531
 猪流感	zhu liu gan	182
 主流化	zhu liu hua	644
 主流级	zhu liu ji	508
@@ -790764,6 +790819,7 @@ sort: by_weight
 自己爱	zi ji ai	1310
 自己按	zi ji an	896
 自己吧	zi ji ba	1451
+自己把	zi ji ba	264
 自己办	zi ji ban	336
 自己搬	zi ji ban	97
 自己班	zi ji ban	77
@@ -792114,6 +792170,8 @@ sort: by_weight
 自选辑	zi xuan ji	107
 自旋流	zi xuan liu	432
 自选曲	zi xuan qu	3
+字渲染	zi xuan ran	32
+自渲染	zi xuan ran	26
 自旋锁	zi xuan suo	91
 自旋态	zi xuan tai	423
 紫玄月	zi xuan yue	129
@@ -797472,6 +797530,8 @@ sort: by_weight
 最下排	zui xia pai	252
 最吓人	zui xia ren	166
 最下限	zui xia xian	302
+最下沿	zui xia yan	51
+最瞎眼	zui xia yan	20
 最显白	zui xian bai	270
 最先被	zui xian bei	765
 最现代	zui xian dai	765
@@ -800757,7 +800817,6 @@ sort: by_weight
 坐这儿	zuo zhe er	47
 做着饭	zuo zhe fan	436
 做这个	zuo zhe ge	8522
-作者郭	zuo zhe guo	508
 作者号	zuo zhe hao	68
 坐着喝	zuo zhe he	28
 作者君	zuo zhe jun	400
@@ -800765,9 +800824,7 @@ sort: by_weight
 作者卡	zuo zhe ka	477
 坐着看	zuo zhe kan	279
 坐着来	zuo zhe lai	414
-作者李	zuo zhe li	796
-坐这里	zuo zhe li	36
-作者刘	zuo zhe liu	806
+坐这里	zuo zhe li	796
 做这么	zuo zhe me	1035
 坐着没	zuo zhe mei	652
 作者们	zuo zhe men	1004
@@ -800789,7 +800846,6 @@ sort: by_weight
 坐着听	zuo zhe ting	69
 做着玩	zuo zhe wan	157
 坐着玩	zuo zhe wan	106
-作者吴	zuo zhe wu	684
 坐着洗	zuo zhe xi	47
 作者系	zuo zhe xi	31
 作者想	zuo zhe xiang	963
@@ -857494,6 +857550,8 @@ sort: by_weight
 充值到账	chong zhi dao zhang	324
 充值点卡	chong zhi dian ka	338
 充值点券	chong zhi dian quan	171
+充值额度	chong zhi e du	88
+重置额度	chong zhi e du	56
 充值发票	chong zhi fa piao	261
 充值返点	chong zhi fan dian	171
 充值返利	chong zhi fan li	60
@@ -957727,6 +957785,7 @@ sort: by_weight
 哈利伯顿	ha li bo dun	35
 哈利波特	ha li bo te	1480
 哈里发国	ha li fa guo	616
+哈利法塔	ha li fa ta	8
 哈里夫妇	ha li fu fu	180
 哈理工的	ha li gong de	220
 哈利路亚	ha li lu ya	261
@@ -958118,6 +958177,7 @@ sort: by_weight
 还差多远	hai cha duo yuan	46
 还差几分	hai cha ji fen	387
 还差几枝	hai cha ji zhi	41
+还差些啥	hai cha xie sha	66
 还差一点	hai cha yi dian	367
 还差一级	hai cha yi ji	144
 海产干货	hai chan gan huo	333
@@ -960320,7 +960380,6 @@ sort: by_weight
 海医附院	hai yi fu yuan	310
 还一年啊	hai yi nian a	4
 海逸诗阁	hai yi shi ge	45
-海一洼水	hai yi wa shui	99
 还以为呢	hai yi wei ne	189
 还以为你	hai yi wei ni	1120
 还以为是	hai yi wei shi	2719
@@ -982222,6 +982281,7 @@ sort: by_weight
 回到宫里	hui dao gong li	468
 回到公司	hui dao gong si	828
 回到宫中	hui dao gong zhong	508
+会捣鼓的	hui dao gu de	49
 回到广州	hui dao guang zhou	711
 回到过去	hui dao guo qu	2779
 诲盗诲淫	hui dao hui yin	153
@@ -988731,6 +988791,8 @@ sort: by_weight
 基础教育	ji chu jiao yu	2170
 基础浇筑	ji chu jiao zhu	369
 基础阶段	ji chu jie duan	918
+基础解析	ji chu jie xi	80
+基础解系	ji chu jie xi	32
 基础矩阵	ji chu ju zhen	10
 基础开挖	ji chu kai wa	356
 基础课部	ji chu ke bu	364
@@ -999723,6 +999785,7 @@ sort: by_weight
 驾驶安全	jia shi an quan	1071
 家世背景	jia shi bei jing	734
 架势不大	jia shi bu da	99
+加是不加	jia shi bu jia	13
 嘉实财富	jia shi cai fu	378
 驾驶舱内	jia shi cang nei	788
 驾驶操作	jia shi cao zuo	634
@@ -1076370,7 +1076433,6 @@ sort: by_weight
 玫瑰子姜	mei gui zi jiang	76
 玫瑰紫釉	mei gui zi you	256
 美国安利	mei guo an li	396
-美国爸爸	mei guo ba ba	675
 美国霸权	mei guo ba quan	630
 美国巴士	mei guo ba shi	230
 美国白蛾	mei guo bai e	405
@@ -1155467,6 +1155529,7 @@ sort: by_weight
 沙地行走	sha di xing zou	4
 杀敌一千	sha di yi qian	226
 杀敌致果	sha di zhi guo	0
+沙嗲米粉	sha dia mi fen	144
 沙嗲牛肉	sha dia niu rou	446
 沙嗲朱律	sha dia zhu lv	194
 沙雕操作	sha diao cao zuo	171
@@ -1155491,8 +1155554,6 @@ sort: by_weight
 沙雕游戏	sha diao you xi	212
 沙雕之神	sha diao zhi shen	45
 沙雕作品	sha diao zuo pin	338
-沙爹米粉	sha die mi fen	144
-沙爹牛肉	sha die niu rou	52
 沙丁胺醇	sha ding an chun	31
 沙丁珊瑚	sha ding shan hu	69
 沙丁鱼酱	sha ding yu jiang	144
@@ -1175580,6 +1175641,7 @@ sort: by_weight
 石构建筑	shi gou jian zhu	270
 是够远的	shi gou yuan de	315
 事故报告	shi gu bao gao	100
+市贾不二	shi gu bu er	4
 食古不化	shi gu bu hua	104
 湿谷产量	shi gu chan liang	4
 事故车辆	shi gu che liang	82
@@ -1176870,7 +1176932,6 @@ sort: by_weight
 施加暴力	shi jia bao li	482
 石家包子	shi jia bao zi	320
 市价变动	shi jia bian dong	144
-市贾不二	shi jia bu er	4
 嗜痂成癖	shi jia cheng pi	153
 十佳城市	shi jia cheng shi	441
 世家出身	shi jia chu shen	590
@@ -1199633,6 +1199694,8 @@ sort: by_weight
 似乎很难	si hu hen nan	778
 似乎很少	si hu hen shao	716
 似乎见过	si hu jian guo	338
+似乎紧张	si hu jin zhang	79
+私户进账	si hu jin zhang	41
 似乎觉得	si hu jue de	273
 死狐狸精	si hu li jing	130
 似乎没有	si hu mei you	3316
@@ -1249853,7 +1249916,8 @@ sort: by_weight
 我坐公交	wo zuo gong jiao	38
 我坐后面	wo zuo hou mian	22
 我坐火车	wo zuo huo che	47
-我坐了个	wo zuo le ge	360
+我做了个	wo zuo le ge	360
+我坐了个	wo zuo le ge	109
 我琢磨着	wo zuo mo zhe	52
 我坐轻轨	wo zuo qing gui	153
 我坐三轮	wo zuo san lun	76
@@ -1286541,6 +1286605,7 @@ sort: by_weight
 羞愧不已	xiu kui bu yi	500
 羞愧交加	xiu kui jiao jia	180
 羞愧难当	xiu kui nan dang	279
+修来修去	xiu lai xiu qu	52
 秀了出来	xiu le chu lai	130
 秀乐沙鹭	xiu le sha lu	220
 秀了一把	xiu le yi ba	151
@@ -1409761,6 +1409826,7 @@ sort: by_weight
 吃的这么光	chi de zhe me guang	10
 吃点热乎的	chi dian re hu de	10
 吃掉鱼干女	chi diao yu gan nv	10
+吃都不想吃	chi dou bu xiang chi	10
 吃都吃不完	chi dou chi bu wan	10
 尺度的把握	chi du de ba wo	10
 吃饭的地儿	chi fan de di er	10
@@ -1414972,6 +1415038,7 @@ sort: by_weight
 电动吸合门	dian dong xi he men	10
 电动学电位	dian dong xue dian wei	10
 电动移位机	dian dong yi wei ji	10
+点都不想点	dian dou bu xiang dian	10
 点对点连接	dian dui dian lian jie	10
 电多极辐射	dian duo ji fu she	10
 电耳镜检查	dian er jing jian cha	10
@@ -1415704,6 +1415771,7 @@ sort: by_weight
 动动嘴皮子	dong dong zui pi zi	10
 动都不敢动	dong dou bu gan dong	10
 动都不能动	dong dou bu neng dong	10
+动都不想动	dong dou bu xiang dong	10
 动都动不了	dong dou dong bu liao	10
 东恩纳宽量	dong en na kuan liang	10
 董二袁刘传	dong er yuan liu zhuan	10
@@ -1416185,6 +1416253,7 @@ sort: by_weight
 杜德森常数	du de sen chang shu	10
 独钓寒江雪	du diao han jiang xue	10
 独栋小别墅	du dong xiao bie shu	10
+读都不想读	du dou bu xiang du	10
 度都没问题	du dou mei wen ti	10
 嘟嘟的讯号	du du de xun hao	10
 都铎式建筑	du duo shi jian zhu	10
@@ -1421269,6 +1421338,7 @@ sort: by_weight
 钙的氧化物	gai de yang hua wu	12
 钙等矿物质	gai deng kuang wu zhi	10
 盖蒂图片社	gai di tu pian she	10
+改都不想改	gai dou bu xiang gai	10
 钙尔奇片剂	gai er qi pian ji	10
 该发生的事	gai fa sheng de shi	10
 改革的办法	gai ge de ban fa	10
@@ -1424570,6 +1424640,7 @@ sort: by_weight
 观点的碰撞	guan dian de peng zhuang	10
 观点和态度	guan dian he tai du	10
 观点和想法	guan dian he xiang fa	10
+管都不想管	guan dou bu xiang guan	10
 官方还宣布	guan fang hai xuan bu	10
 管风琴教堂	guan feng qin jiao tang	10
 观复博物馆	guan fu bo wu guan	10
@@ -1426933,6 +1427004,7 @@ sort: by_weight
 核动力潜舰	he dong li qian jian	10
 河东区法院	he dong qu fa yuan	10
 何东图书馆	he dong tu shu guan	10
+喝都不想喝	he dou bu xiang he	10
 和对方沟通	he dui fang gou tong	10
 荷顿奇遇记	he dun qi yu ji	10
 和鄂尔勒克	he e er le ke	10
@@ -1429207,6 +1429279,7 @@ sort: by_weight
 换地权益书	huan di quan yi shu	10
 环东二大道	huan dong er da dao	10
 环东一大道	huan dong yi da dao	10
+换都不想换	huan dou bu xiang huan	10
 环法单车赛	huan fa dan che sai	10
 环法兰德斯	huan fa lan de si	10
 幻法双子星	huan fa shuang zi xing	10
@@ -1429800,6 +1429873,7 @@ sort: by_weight
 会德丰大厦	hui de feng da sha	10
 惠蒂尔学院	hui di er xue yuan	10
 汇点反映法	hui dian fan ying fa	10
+回都不想回	hui dou bu xiang hui	10
 回鄂尔多斯	hui e er duo si	10
 回额尔古纳	hui e er gu na	10
 回二连浩特	hui er lian hao te	10
@@ -1434185,6 +1434259,7 @@ sort: by_weight
 介电损耗角	jie dian sun hao jiao	10
 结点余空间	jie dian yu kong jian	10
 借东西要还	jie dong xi yao huan	10
+接都不想接	jie dou bu xiang jie	10
 解毒的功效	jie du de gong xiao	10
 戒毒管理局	jie du guan li ju	10
 截断平均数	jie duan ping jun shu	10
@@ -1438398,7 +1438473,6 @@ sort: by_weight
 可数加性族	ke shu jia xing zu	10
 可数无限集	ke shu wu xian ji	10
 可数性公理	ke shu xing gong li	10
-瞌睡虫羽罗	ke shui chong yu luo	10
 恪顺皇贵妃	ke shun huang gui fei	10
 可撕开鞘组	ke si kai qiao zu	10
 可送货上门	ke song huo shang men	10
@@ -1440176,6 +1440250,7 @@ sort: by_weight
 利东街商场	li dong jie shang chang	10
 锂动力电池	li dong li dian chi	10
 理都不理我	li dou bu li wo	10
+理都不想理	li dou bu xiang li	10
 粒度测定法	li du ce ding fa	10
 丽都大戏院	li du da xi yuan	10
 力度和节奏	li du he jie zou	10
@@ -1441406,6 +1441481,7 @@ sort: by_weight
 聊倒是聊过	liao dao shi liao guo	10
 聊得来的伴	liao de lai de ban	10
 辽东公孙氏	liao dong gong sun shi	10
+聊都不想聊	liao dou bu xiang liao	10
 辽国萧太后	liao guo xiao tai hou	10
 辽河北道站	liao he bei dao zhan	10
 廖化作先锋	liao hua zuo xian feng	10
@@ -1443291,6 +1443367,7 @@ sort: by_weight
 麦迪霉素片	mai di mei su pian	10
 买点和卖点	mai dian he mai dian	10
 买电子产品	mai dian zi chan pin	10
+买都不想买	mai dou bu xiang mai	10
 买都买不到	mai dou mai bu dao	10
 脉度第十七	mai du di shi qi	10
 迈尔德实验	mai er de shi yan	10
@@ -1448555,6 +1448632,7 @@ sort: by_weight
 碰丁先生传	peng ding xian sheng zhuan	10
 碰都不敢碰	peng dou bu gan peng	10
 碰都不能碰	peng dou bu neng peng	10
+碰都不想碰	peng dou bu xiang peng	10
 鹏飞九万里	peng fei jiu wan li	10
 澎湖北甲宫	peng hu bei jia gong	10
 棚户区改造	peng hu qu gai zao	10
@@ -1449202,6 +1449280,7 @@ sort: by_weight
 凭营业执照	ping ying ye zhi zhao	10
 平庸的邪恶	ping yong de xie e	10
 凭有效证件	ping you xiao zheng jian	10
+评优与评奖	ping you yu ping jiang	10
 平原君赵胜	ping yuan jun zhao sheng	10
 平圆柱透镜	ping yuan zhu tou jing	10
 平运动共振	ping yun dong gong zhen	10
@@ -1449265,6 +1449344,7 @@ sort: by_weight
 婆罗摩火山	po luo mo huo shan	10
 婆罗摩笈多	po luo mo ji duo	10
 婆罗痆斯国	po luo nie si guo	10
+珀罗谐振腔	po luo xie zhen qiang	10
 婆罗洲州属	po luo zhou zhou shu	10
 破密集防守	po mi ji fang shou	10
 破迷正道歌	po mi zheng dao ge	10
@@ -1452362,6 +1452442,7 @@ sort: by_weight
 驱动的问题	qu dong de wen ti	10
 去动物园了	qu dong wu yuan le	10
 去动物园玩	qu dong wu yuan wan	10
+去都不想去	qu dou bu xiang qu	10
 祛痘的产品	qu dou de chan pin	10
 祛痘的方法	qu dou de fang fa	10
 祛痘祛痘印	qu dou qu dou yin	10
@@ -1463412,8 +1463493,8 @@ sort: by_weight
 台客狂飨曲	tai ke kuang xiang qu	10
 台科人社院	tai ke ren she yuan	10
 太空杯系列	tai kong bei xi lie	10
+太空飞行器	tai kong fei xing qi	12
 太空飞行棋	tai kong fei xing qi	10
-太空飞行器	tai kong fei xing qi	10
 太空人宾宾	tai kong ren bin bin	10
 太空嘻哈族	tai kong xi ha zu	10
 台口式路基	tai kou shi lu ji	10
@@ -1463428,7 +1463509,6 @@ sort: by_weight
 抬梁式构架	tai liang shi gou jia	10
 太了不起了	tai liao bu qi le	10
 泰梅尔半岛	tai mei er ban dao	10
-太梅尔半岛	tai mei er ban dao	10
 钛镁合金门	tai mei he jin men	10
 台美基金会	tai mei ji jin hui	10
 太没人性了	tai mei ren xing le	10
@@ -1464192,6 +1464272,7 @@ sort: by_weight
 体电荷密度	ti dian he mi du	12
 体电流密度	ti dian liu mi du	10
 提点刑狱司	ti dian xing yu si	10
+提都不想提	ti dou bu xiang ti	10
 题都看不懂	ti dou kan bu dong	10
 提都没提过	ti dou mei ti guo	10
 题都城南庄	ti du cheng nan zhuang	10
@@ -1464361,6 +1464442,7 @@ sort: by_weight
 体制和机制	ti zhi he ji zhi	10
 体制内黑话	ti zhi nei hei hua	10
 体制性障碍	ti zhi xing zhang ai	10
+体质与健康	ti zhi yu jian kang	10
 体重的变化	ti zhong de bian hua	10
 体重的控制	ti zhong de kong zhi	10
 体重的下降	ti zhong de xia jiang	10
@@ -1465242,6 +1465324,7 @@ sort: by_weight
 烃的衍生物	ting de yan sheng wu	10
 廷蒂纳岩石	ting di na yan shi	10
 听调不听宣	ting diao bu ting xuan	10
+听都不想听	ting dou bu xiang ting	10
 听都没听过	ting dou mei ting guo	10
 停都停不住	ting dou ting bu zhu	10
 庭渡久侘歌	ting du jiu cha ge	10
@@ -1466602,6 +1466685,7 @@ sort: by_weight
 万德庄大街	wan de zhuang da jie	10
 玩点不一样	wan dian bu yi yang	10
 玩懂手机网	wan dong shou ji wang	10
+玩都不想玩	wan dou bu xiang wan	10
 丸都山故城	wan dou shan gu cheng	10
 腕度烧伤双	wan du shao shang shuang	10
 万多洛斯基	wan duo luo si ji	10
@@ -1467521,6 +1467605,7 @@ sort: by_weight
 维护建设税	wei hu jian she shui	10
 危化品泄漏	wei hua pin xie lou	10
 为华语乐坛	wei hua yu yue tan	10
+微环谐振器	wei huan xie zhen qi	10
 味皇茶餐厅	wei huang cha can ting	10
 位皇家骑士	wei huang jia qi shi	10
 为活动致辞	wei huo dong zhi ci	10
@@ -1468162,6 +1468247,7 @@ sort: by_weight
 稳定性试验	wen ding xing shi yan	10
 稳定元素岛	wen ding yuan su dao	10
 问东鸿浩运	wen dong hong hao yun	10
+问都不想问	wen dou bu xiang wen	10
 温都尔格根	wen dou er ge gen	10
 温度的变化	wen du de bian hua	10
 温度的测量	wen du de ce liang	10
@@ -1472154,6 +1472240,7 @@ sort: by_weight
 向东是大海	xiang dong shi da hai	10
 想都别想了	xiang dou bie xiang le	10
 想都不敢想	xiang dou bu gan xiang	10
+想都不想想	xiang dou bu xiang xiang	10
 想都不要想	xiang dou bu yao xiang	10
 想都不用想	xiang dou bu yong xiang	10
 想都没想到	xiang dou mei xiang dao	10
@@ -1472826,7 +1472913,6 @@ sort: by_weight
 小饼如嚼月	xiao bing ru jue yue	10
 小波包分解	xiao bo bao fen jie	10
 萧伯纳字母	xiao bo na zi mu	10
-小菜鸟泽泽	xiao cai niao ze ze	10
 小仓山房集	xiao cang shan fang ji	10
 小查与寇弟	xiao cha yu kou di	10
 小柴胡冲剂	xiao chai hu chong ji	10
@@ -1472846,7 +1472932,6 @@ sort: by_weight
 孝成赵皇后	xiao cheng zhao huang hou	10
 小城镇发展	xiao cheng zhen fa zhan	10
 小城镇建设	xiao cheng zhen jian she	10
-小虫爱基基	xiao chong ai ji ji	10
 小丑的对白	xiao chou de dui bai	10
 小丑与天鹅	xiao chou yu tian e	10
 小出保太郎	xiao chu bao tai lang	10
@@ -1472873,8 +1472958,6 @@ sort: by_weight
 孝定景皇后	xiao ding jing huang hou	10
 孝定李太后	xiao ding li tai hou	10
 小动脉硬化	xiao dong mai ying hua	10
-小豆丁叮叮	xiao dou ding ding ding	10
-小豆升值吧	xiao dou sheng zhi ba	10
 效度的错觉	xiao du de cuo jue	10
 消毒碘棉签	xiao du dian mian qian	10
 消毒和灭菌	xiao du he mie jun	10
@@ -1473693,6 +1473776,7 @@ sort: by_weight
 邪典电视剧	xie dian dian shi ju	10
 鞋店事务所	xie dian shi wu suo	10
 躞蹀御沟上	xie die yu gou shang	10
+写都不想写	xie dou bu xiang xie	10
 斜对称矩阵	xie dui chen ju zhen	10
 斜对称张量	xie dui chen zhang liang	10
 斜多项式环	xie duo xiang shi huan	10
@@ -1475710,6 +1475794,7 @@ sort: by_weight
 薛定谔之裙	xue ding e zhi qun	10
 薛定猫的谔	xue ding mao de e	10
 薛丁山征西	xue ding shan zheng xi	10
+学都不想学	xue dou bu xiang xue	10
 学而时习之	xue er shi xi zhi	10
 学而思培优	xue er si pei you	10
 学而优则仕	xue er you ze shi	10
@@ -1480725,6 +1480810,7 @@ sort: by_weight
 永定门西街	yong ding men xi jie	10
 永定门之战	yong ding men zhi zhan	10
 甬东天后宫	yong dong tian hou gong	10
+用都不想用	yong dou bu xiang yong	10
 拥堵的城市	yong du de cheng shi	10
 拥堵的道路	yong du de dao lu	10
 拥堵的交通	yong du de jiao tong	10
@@ -1481173,7 +1481259,7 @@ sort: by_weight
 诱惑力十足	you huo li shi zu	10
 有几把刷子	you ji ba shua zi	10
 有机成因论	you ji cheng yin lun	10
-有机地结合	you ji di jie he	10
+有机地结合	you ji de jie he	10
 游击队队长	you ji dui dui zhang	10
 有机肥施用	you ji fei shi yong	10
 有几分神似	you ji fen shen si	10
@@ -1484137,6 +1484223,7 @@ sort: by_weight
 再也不回来	zai ye bu hui lai	10
 再也不可能	zai ye bu ke neng	10
 在也不可能	zai ye bu ke neng	10
+再也遇不到	zai ye yu bu dao	10
 在一定程度	zai yi ding cheng du	10
 在一个点上	zai yi ge dian shang	10
 再一个谎言	zai yi ge huang yan	10
@@ -1490796,6 +1490883,7 @@ sort: by_weight
 做得太过分	zuo de tai guo fen	10
 做得特别好	zuo de te bie hao	10
 做得怎么样	zuo de zen me yang	10
+做都不想做	zuo dou bu xiang zuo	10
 做对的事情	zuo dui de shi qing	10
 做顿好吃的	zuo dun hao chi de	10
 做多或做空	zuo duo huo zuo kong	10
@@ -1541143,7 +1541231,6 @@ sort: by_weight
 蹦蹦跳跳的游戏	beng beng tiao tiao de you xi	10
 崩溃边缘的女人	beng kui bian yuan de nv ren	10
 崩塌滑坡泥石流	beng ta hua po ni shi liu	10
-泵为注水密封的	beng wei zhu shui mi feng de	10
 彼岸花盛开之夜	bi an hua sheng kai zhi ye	10
 彼岸花绽放之夜	bi an hua zhan fang zhi ye	10
 毕奥萨伐尔定律	bi ao sa fa er ding lv	10
@@ -1548394,6 +1548481,7 @@ sort: by_weight
 红藕香残玉簟秋	hong ou xiang can yu dian qiu	10
 红旗卷起农奴戟	hong qi juan qi nong nu ji	10
 红隼反装甲火箭	hong sun fan zhuang jia huo jian	10
+洪太尉误走妖魔	hong tai wei wu zou yao mo	10
 红外分光光度法	hong wai fen guang guang du fa	10
 红霞万朵百重衣	hong xia wan duo bai chong yi	10
 红杏枝头春意闹	hong xing zhi tou chun yi nao	10
@@ -1553644,6 +1553732,7 @@ sort: by_weight
 杖藜扶我过桥东	zhang li fu wo guo qiao dong	10
 杖藜徐步转斜阳	zhang li xu bu zhuan xie yang	10
 张良是时从沛公	zhang liang shi shi cong pei gong	10
+张天师祈禳瘟疫	zhang tian shi qi rang wen yi	10
 张旭三杯草圣传	zhang xu san bei cao sheng chuan	10
 张翼德怒鞭督邮	zhang yi de nu bian du you	10
 朝辞白帝彩云间	zhao ci bai di cai yun jian	10
